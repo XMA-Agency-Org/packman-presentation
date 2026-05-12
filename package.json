@@ -1,0 +1,16 @@
+{
+  "name": "presentation",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "slidev build packman-competitive-teardown.md",
+    "dev": "slidev packman-competitive-teardown.md --open",
+    "export": "slidev export packman-competitive-teardown.md"
+  },
+  "dependencies": {
+    "@slidev/cli": "^52.15.2",
+    "@slidev/theme-default": "latest",
+    "@slidev/theme-seriph": "latest",
+    "vue": "^3.5.33"
+  }
+}
