@@ -38,7 +38,7 @@ class: text-center
 
 ---
 layout: image
-image: ./assets/funnel-bottleneck-1.jpg
+image: /funnel-bottleneck-1.jpg
 ---
 
 ---
@@ -137,7 +137,7 @@ class: text-center
 
 ---
 layout: image
-image: ./assets/signup-flow-proposed.jpg
+image: /signup-flow-proposed.jpg
 ---
 
 ---
